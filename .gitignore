@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+data/output/*
+!data/output/.gitkeep
+data/my_csv/*
+!data/my_csv/.gitkeep
+*.pyc
+.DS_Store
