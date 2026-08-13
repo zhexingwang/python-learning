@@ -1,0 +1,7 @@
+  recorded_at , location , metric , amount , note
+01-Apr-2026 08:00, Plant D, TEMP-01, 23.0, ok
+01-Apr-2026 16:00, Plant D, TEMP-01, , missing
+01-Apr-2026 08:00, Plant D, PRESS-01, 98.2, ok
+02-Apr-2026 08:00, Plant D, TEMP-01, 22.4, ok
+02-Apr-2026 16:00, Plant D, TEMP-01, 23.6, ok
+not-a-date, Plant D, PRESS-01, 97.5, bad time
